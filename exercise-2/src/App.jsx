@@ -16,8 +16,8 @@ export const myData = {
 export function User() {
   return (
     <div id="user" data-testid="user">
-      <h2>TODO: FIRST NAME LAST NAME</h2>
-      <p>TODO: TITLE</p>
+      <h2>{firstName} {lastName}</h2>
+      <p>{title}</p>
     </div>
   );
 }
@@ -27,8 +27,8 @@ function App() {
     <div id="app">
       <h1>PNV React Team !!</h1>
       <p>Here are some PNV React masters, do you know them?</p>
-      <User /> {/* This line needs some changes*/}
-      <User /> {/* This line needs some changes*/}
+      <User data={vinhData} /> {/* This line needs some changes*/}
+      <User data={myData} /> {/* This line needs some changes*/}
     </div>
   );
 }
